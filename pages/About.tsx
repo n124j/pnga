@@ -3,7 +3,7 @@ import { Eye, ShieldCheck, Target } from 'lucide-react';
 import Seo, { breadcrumbJsonLd } from '../components/Seo';
 import PageHeader from '../components/PageHeader';
 import { GALLERY_IMAGES } from '../data/gallery';
-import { MISSION, SITE, VALUES, VISION } from '../lib/site';
+import { ABOUT, MISSION, SITE, VALUES, VISION } from '../lib/site';
 
 const SUPPORTERS = ['Montgomery County Recovery Office', 'Philip Jaisohn Memorial Foundation', 'Private contributors'];
 
@@ -21,18 +21,7 @@ export default function About() {
         <section aria-labelledby="who" className="grid items-start gap-8 lg:grid-cols-[3fr_2fr]">
           <div className="space-y-4 text-lg text-slate-800">
             <h2 id="who" className="text-3xl font-bold text-navy">Who we are</h2>
-            <p>
-              The foundation of the Pennsylvania Nepalese Guthi Association (PNGA) was laid on spontaneous community
-              actions spearheaded by a few Nepalese immigrants in Montgomery County to restore social justice and
-              reduce vulnerabilities of immigrant communities in Pennsylvania. PNGA is a 501(c)(3) community-based
-              organization.
-            </p>
-            <p>
-              Unlike other communities of color, low-income immigrants, particularly Asians, face cultural and language
-              barriers, including disproportionate racial disparities that reduce their access to opportunities and
-              resources. PNGA strives to empower communities of color, particularly Asians. Our current programs focus
-              primarily on Nepalese and other South Asian communities.
-            </p>
+            {ABOUT.map((p) => <p key={p}>{p}</p>)}
             <p className="flex flex-wrap gap-x-6 gap-y-2">
               <Link to="/about/history" className="font-bold text-navy underline">Our history</Link>
               <Link to="/about/leadership" className="font-bold text-navy underline">Our board of directors</Link>

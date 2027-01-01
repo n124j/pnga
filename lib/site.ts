@@ -64,6 +64,11 @@ export const NAV_LINKS = [
   { to: '/contact', label: 'Contact' },
 ] as const;
 
+/** "About us" text, shown on the homepage and the About page. One entry per paragraph. */
+export const ABOUT = [
+  'The foundation of the Pennsylvania Nepalese Guthi Association (PNGA) was laid on spontaneous community actions spearheaded by a few Nepalese immigrants in Montgomery County to restore social justice and reduce vulnerabilities of immigrant communities in Pennsylvania. PNGA is a 501(c)(3) community-based organization.',
+  'Unlike other communities of color, low-income immigrants, particularly Asians, face cultural and language barriers, including disproportionate racial disparities that reduce their access to opportunities and resources. PNGA strives to empower communities of color, particularly Asians. Our current programs focus primarily on Nepalese and other South Asian communities.',
+];
 export const VISION =
   'A fair and just Pennsylvania where all residents, irrespective of race, ethnicity and gender, live with dignity and have equal opportunities to prosper.';
 export const MISSION =
